@@ -1,0 +1,614 @@
+# TAHOOR'S TRANSFORMATION OS — v2.1
+
+**16-week body recomposition system, engineered for a student founder.**
+This is the operational layer of Plan V2, incorporating audit refinements (stress tracking, illness protocols, travel playbook, Founder Emergency Mode, environmental design, implementation intentions, loaded carries, thoracic mobility).
+
+**How to run this doc:** Section 1 is what you do today. Section 2 is what you do Sunday. Sections 5–8 are what you consult when something goes wrong. Sections 3–4 are calendar reminders.
+
+---
+
+## 0. THE THREE NON-NEGOTIABLES
+
+Everything else in this document is optimization. These three are the plan:
+
+1. **Sleep** — 7+ hours actual, wake 6:30 AM ±30 min
+2. **Protein** — 140g/day, one green vegetable at lunch and dinner
+3. **Train** — 3 lifting sessions/week (Mon/Wed/Fri)
+
+Hit these 16 weeks straight, miss everything else → you transform.
+Hit 12 optimizations and miss these → you don't.
+
+**Tier 0 Emergency Rule** — if life implodes and even the three feel impossible:
+Sleep + Protein + 20-minute walk. Habit preserved. Zero guilt. Resume when the storm passes.
+
+---
+
+## 1. DAILY SOP
+
+### 1A. Weekday Training Day (Mon / Wed / Fri)
+
+Monday is training + heavy solo deep-work (no classes).
+Wed/Fri are internship (Wed) / college (Fri) days ending in a gym session.
+
+| Time | Block | What actually happens |
+|---|---|---|
+| 6:30 AM | Wake | 500ml water, sunlight window, brush, 3 min mobility. **No phone.** |
+| 7:00 AM | Readiness log (30s) + breakfast + supplements | Log 4 metrics (see §7C). Take D3/omega-3/psyllium. |
+| 7:30–8:30 AM | **Deep work block** | ATEDD architecture / MUNSHI firmware / hardest thinking. Phone airplane mode. |
+| 8:30–9:00 AM | Transition + commute | Real buffer, not fake. |
+| 9:00 AM – 5:30 PM | Internship (Mon/Wed) / College (Fri) | 3-min movement every 45 min. |
+| 1:00 PM | Lunch (~40g protein) | 10-min walk after. |
+| 4:00 PM | Snack (~30g protein) | Pre-workout fuel. |
+| 5:30–6:00 PM | Transition to gym | Real buffer. |
+| 6:00–7:15 PM | **GYM** | See §1E for session-specific structure. |
+| 7:15–8:15 PM | Shower + post-workout meal + family dinner (~40g) | Human time. |
+| 8:15–8:30 PM | 10-min walk | Glucose management + wind-down. |
+| **8:30 PM** | **COGNITIVE LOCK** | Zero code / product / architecture. Hard rule. |
+| 8:30–9:30 PM | Human hour | Family, decompression, light admin only (no new thinking). |
+| 9:30–10:00 PM | Journal + tomorrow's top 3 (paper) + dim lights | |
+| 10:00–10:20 PM | Tier 2 mobility (5 min) + reading (paper book) | |
+| 10:20 PM | Phone to another room, magnesium if prescribed | |
+| **10:30 PM** | **LIGHTS OUT** | |
+
+### 1B. Weekday Rest Day (Tue / Thu)
+
+Tue = intern day. Thu = college day. Same shape as training day *without* the gym block.
+
+- 6:00–8:00 PM: freed. Rotate — one evening lighter ATEDD admin, the next evening family/hobby/decompression. **Do not work every rest evening.**
+- 15-min walk sometime after lunch.
+- Same 8:30 PM cognitive lock. Same 10:30 PM lights out.
+
+### 1C. Saturday
+
+| Time | Block |
+|---|---|
+| 7:00 AM | Wake (+30 min drift OK) |
+| 7:00–8:00 AM | Slow morning: breakfast, journal, no rush |
+| 8:00–9:00 AM | Weekly progress photos + measurements + Tier 3 mobility (20 min) |
+| 9:00 AM – 12:00 PM | **Deep work block — biggest weekly ATEDD/MUNSHI window** |
+| 12:00–2:00 PM | Lunch + family/decompression |
+| 2:00–5:00 PM | Second deep work OR hobby/rest (whichever the week needs) |
+| 5:00 PM + | Off. Family, friends, planned social meal (this is your #2 off-template meal) |
+| 10:30 PM | Lights out |
+
+### 1D. Sunday — Reserve Day
+
+Sunday absorbs the week's slippage. It is **not** a productivity day.
+
+| Time | Block |
+|---|---|
+| 7:00 AM | Wake |
+| 7:00–8:30 AM | Slow morning + refeed breakfast (+400 kcal carbs) |
+| 8:30–9:00 AM | Zone 2 cardio — 25 min bike or incline walk |
+| 9:00–10:00 AM | **Weekly Review (15 min tight, see §2) + grocery order + meal prep list** |
+| 10:00 AM – 12:00 PM | Meal prep (60 min, see §7D) + household admin |
+| 12:00–2:00 PM | Family lunch — Sunday refeed, no template stress |
+| 2:00–5:00 PM | Deep work OR catch-up on slipped items OR rest (whichever the week demands) |
+| 5:00–7:00 PM | Decompression — hobby, book, no screens |
+| 7:00 PM | Light dinner |
+| 8:00–9:30 PM | Family + Tier 2 mobility + **gym bag packed for Monday** |
+| 10:00 PM | Lights out — Monday starts Sunday night |
+
+**Sunday rule:** if the week ran red-flags-heavy, the Sunday afternoon deep-work block becomes rest. Do not punish a bad week by burning Sunday.
+
+### 1E. Gym Session Templates
+
+Warmup (10 min, same every session):
+- 5 min bike / incline treadmill (conversational pace)
+- 3 min dynamic mobility (hips + t-spine for lower; shoulders + t-spine for upper)
+- Activation drills (2 min): band pull-apart + external rotation (upper) OR glute bridge + mini-band walk (lower)
+- Ramp sets on primary: empty bar × 8 → 40% × 5 → 65% × 3 → 85% × 1 → working
+
+**Upper A (Monday)**
+1. Barbell Bench Press — 3 × 6–8 (machine press Wk 1–2)
+2. Chest-Supported Row — 3 × 8–10
+3. Seated DB Shoulder Press — 3 × 8–10
+4. Lat Pulldown (wide, pronated) — 3 × 10–12
+5. Barbell or DB Curl — 3 × 10
+6. Face Pull — 2 × 15 *(non-negotiable)*
+
+**Lower A (Wednesday)**
+1. Back Squat — 3 × 6–8 (goblet + leg press Wk 1–2)
+2. Romanian Deadlift — 3 × 8–10 (DB → barbell Wk 3+)
+3. Leg Press — 3 × 10–12
+4. Seated Hamstring Curl — 3 × 12
+5. Standing Calf Raise — 3 × 12
+6. Pallof Press + Dead Bug — 3 × 10/side each
+
+**Upper B (Friday)**
+1. Incline DB Press (30°) — 3 × 8–10
+2. Assisted Pull-up OR Neutral Lat Pulldown — 3 × 6–10
+3. Single-arm DB Row — 3 × 10/side
+4. DB Lateral Raise — 3 × 12–15
+5. Cable Pushdown — 3 × 12
+6. Incline DB Curl — 3 × 10
+7. **Loaded Carry** (finisher, once/week) — 2–3 sets × 30–40m (farmer or suitcase)
+
+**Sunday Cardio**
+- 25 min Zone 2 (bike or incline treadmill 5.5 km/h, 10% grade). HR 140–155. Talk test: conversation but not song.
+- During diet-break weeks (7–8, 13): increase to 35–40 min *only if* recovery green.
+
+**Grip work** (bake into Upper B or as finisher): dead hang, plate pinch, or the loaded carry itself covers it.
+
+**Thoracic drills** (2–3x/week, 3 min, before or between sets): open books, thread-the-needle. Non-negotiable for a coder.
+
+---
+
+## 2. WEEKLY SOP (Sunday, 15 min hard cap)
+
+### Part 1 — Data pull (3 min)
+- 7-day bodyweight average vs last week (Tue + Fri fasted readings)
+- Waist vs last week (navel, empty stomach)
+- 4 compound top sets vs last week (Squat / Trap-Bar DL / Bench / Row)
+- Adherence %: nutrition days / training days / sleep days ≥ 7 hrs
+- Resting HR weekly average
+- Stress score (1–10, self-rated for the week)
+
+### Part 2 — Diagnosis (7 min)
+Three questions only:
+1. **Am I on trajectory?** (Target: −0.3 to −0.6 kg/week in cut phases; 0 in diet breaks)
+2. **What broke this week?**
+3. **What's the ONE change for next week?**
+
+Bonus question (weekly): **What should I STOP doing next week?** Elite reviews subtract, not just add.
+
+### Part 3 — Preview next week (5 min)
+- Look at the calendar. Identify heavy days (deliverables, exams, family, travel).
+- **Decide NOW:** Standard 3-day, Founder Mode (2-day), or Emergency Mode (1-day)?
+- Which meals will be hard? Pre-decide.
+- Any known disruptors (travel, event, illness recovery)? Trigger the relevant §8 playbook.
+
+**Log one line.** Done.
+
+---
+
+## 3. MONTHLY SOP (Weeks 4, 8, 12, 16 — 15 min)
+
+- Progress photos: front / side / back. Same lighting, same time, same pose.
+- Full measurements: chest, waist, hips, thigh, arm.
+- Compound lift audit: are all 4 numbers moving? If any stalled 2+ weeks → apply §5C plateau tree.
+- Movement quality re-check: squat depth, hinge, overhead mobility, shoulder symmetry.
+- Objective recovery marker: monthly push-up AMRAP OR broad jump. Trending up = system healthy.
+- Adherence retrospective: which pattern broke most often? Pre-decide the fix for next month.
+
+---
+
+## 4. QUARTERLY SOP (Baseline, Wk 8, Wk 16)
+
+**Full blood panel:**
+HbA1c · fasting insulin · full lipid profile · **ApoB (mandatory)** · LFT · KFT · TSH · Vit D · B12 · ferritin · hs-CRP.
+
+**Baseline additions (one-time, Wk 0):**
+- Family cardiometabolic history: first-degree relatives with early heart disease / diabetes / hypertension / stroke. Note it in the log.
+- Home BP baseline (7-day avg, morning + evening).
+
+**Wk 8 lipid trigger:** if ApoB > 90 mg/dL → drop whole eggs to 2/week + paneer to 2x/week for remainder of program. Schedule cardiologist in Wk 12.
+
+**Annual (background):** dental exam, eye exam, BP re-check if trending elevated.
+
+---
+
+## 5. DECISION TREES
+
+### 5A. Morning Readiness → Training Decision
+
+```
+Wake up. Answer 3 questions:
+  1. Slept < 6.5 hrs last night?           → FLAG 1
+  2. Woke feeling < 5/10?                   → FLAG 2
+  3. Resting HR ≥ 8 bpm above baseline
+     OR persistent joint (not muscle) pain? → FLAG 3
+
+0 flags → Train as planned.
+1 flag  → Train as planned. Watch closely.
+2 flags → Drop volume 40% (one fewer set each). Skip cardio.
+          Extra 20g protein at dinner. In bed by 10:00 PM.
+3 flags → Skip lifting. 20-min walk instead. Same sleep + protein protocol.
+          Reassess tomorrow. If flags persist → unscheduled deload week.
+```
+
+**Flag priority (when in doubt about severity):**
+Sleep > Joint pain > Elevated HR > Subjective fatigue.
+
+### 5B. Meal Curveball
+
+```
+Something disrupted the meal template. What is it?
+
+Missed a meal          → Combine into next. Hit day protein total. Don't skip.
+Family / social meal   → Eat it. Protein first. No compensation tomorrow.
+Restaurant (unplanned) → Protein → veg → carbs → dessert only if intentional.
+                         Skip sugary drinks.
+Off-template exceeded  → Return to template NEXT meal. No punishment cardio.
+Hungry between meals   → Protein + veg first. Wait 20 min. Carbs only if still hungry.
+Sunday                 → Refeed day. Bigger carbs. No guilt. Family lunch is the point.
+```
+
+### 5C. Lift Plateau
+
+```
+A lift didn't hit its target reps/load this week.
+
+Missed by 1 rep, felt strong → Retry next session. No change.
+Missed by 2+ reps            → Same load next session. Focus on RPE.
+Stalled 2 consecutive weeks  → NEUROLOGICAL PLATEAU PROTOCOL:
+                                 - Drop load 10% next session
+                                 - Rebuild via reps first (not load) for 2 weeks
+                                 - Then reset and progress normally
+Stalled 3+ weeks + fatigue   → Unscheduled deload week (60% loads).
+Joint pain (not muscle)      → Sub in pain-free alternative. Don't grind.
+```
+
+### 5D. Sleep Disruption
+
+```
+What happened last night?
+
+Slept 6–7 hrs                → Normal day. Coffee stops at 2 PM.
+Slept < 6 hrs                → Wake at scheduled time. Coffee 2 PM cutoff.
+                                In bed 9:30 PM tonight.
+                                Next training = drop-volume day.
+Up past midnight             → Wake 7:30 AM max (never +60 min).
+                                In bed 9:30 PM tonight.
+< 6 hrs, 2 nights in a row   → Trigger 5A recovery. Drop tomorrow's volume.
+Can't fall asleep (25 min)   → Get up. Read paper in dim light. Return sleepy.
+                                Don't check phone. Don't code.
+```
+
+### 5E. Weekly Load Selection (Sunday preview)
+
+```
+Look at the coming week. Categorize:
+
+STANDARD week (no big deliverables, exams, or events)
+  → 3-day lifting split + Sunday cardio
+  → Full nutrition template
+
+CRUNCH week (1 major deliverable OR exam OR travel day)
+  → FOUNDER MODE: 2 full-body sessions (Mon/Tue + Thu/Fri, 45 min)
+  → Same nutrition. Sleep locked.
+  → Decide by SUNDAY. Don't wait until Wednesday.
+
+CRISIS week (multiple stacking: exam + product launch + family)
+  → FOUNDER EMERGENCY MODE: 1 full-body session (any day, 40 min)
+  → Maintenance calories (TDEE, not deficit)
+  → Sleep + protein locked. Daily walks. Everything else negotiable.
+
+RECOVERY week (post-2 consecutive Founder/Emergency weeks)
+  → Standard 3-day split BUT at 70% volume
+  → This is automatic. Dissipate accumulated fatigue.
+```
+
+### 5F. Sick Day
+
+```
+Symptoms present.
+
+Runny nose, mild scratchy throat, no fever
+  → Train at 60% intensity. Skip cardio.
+
+Fever, body aches, GI upset, "above the neck + below"
+  → NO training until 24-48 hrs symptom-free.
+  → Enter Maintenance Mode: TDEE + 200 kcal, keep protein at 140g.
+  → Hydrate aggressively. Sleep 8+ hrs.
+
+Symptom-free 48 hrs
+  → First session = 50% volume, feels-easy pace.
+  → Second session = 75%.
+  → Third session = normal.
+  → Do NOT try to "make up" missed workouts.
+```
+
+### 5G. Travel
+
+```
+What kind of travel?
+
+Day trip / same city
+  → Standard day. Pack protein snacks + water bottle.
+
+1–3 night trip (business or family)
+  → FOUNDER MODE by default.
+  → Hotel gym: 1 full-body session (bench, row, squat/leg press, 3x each, 30 min).
+  → No gym: 30-min walk + bodyweight (push-ups, squats, planks, 3 rounds).
+  → Nutrition: protein first every meal. Skip breakfast pastries.
+  → Sleep: earplugs + eye mask always in bag.
+
+4+ nights (vacation, long family visit)
+  → MAINTENANCE MODE.
+  → 2 walks/day, one bodyweight circuit every other day.
+  → Eat locally, protein-anchored. Don't try to "cut" while traveling.
+  → Resume plan on return day WITHOUT compensation.
+```
+
+---
+
+## 6. THE RULES
+
+### Nutrition
+1. Protein floor = 140g. Non-negotiable.
+2. Vegetables at lunch AND dinner. Half plate.
+3. Never below 2,200 kcal.
+4. 2 off-template meals/week baseline. One planned Sat, one flexible.
+5. Sunday = refeed day. +400 kcal, mostly carbs. No guilt.
+6. Whole eggs ≤ 4/week in cut phases (8/week in ramp/break).
+7. Oily fish 3x/week minimum.
+8. Saturated fat ≤ 20g/day. Ghee ≤ 1 tbsp. Paneer max 3x/week (2x if ApoB elevated).
+9. Psyllium 5–7g daily with breakfast.
+10. Family dinner is not a cheat meal. It's just dinner.
+
+### Training
+11. 3 sessions/week is the default, not the floor.
+12. Volume caps: Phase 1 (6–8), Phase 2 (9–11), Phase 3 (10–12) sets/muscle/week.
+13. RIR: compounds 1–3, isolations 0–2 (later phases).
+14. Load only follows reps. Stall 2 weeks → 10% drop, rebuild.
+15. Trap-bar deadlift is the default hinge for 16 weeks.
+16. Warmup never skipped. Face pulls never skipped.
+17. Zone 2 = one session/week, Sundays. No HIIT. No running (Month 5+ if wanted).
+18. Post-meal walks are glucose management, not cardio. 10 min after lunch/dinner if convenient.
+19. Steps: 7,000/day baseline, not 10,000.
+
+### Sleep
+20. Lights out 10:30 PM. Wake 6:30 AM. In bed 8 hours.
+21. Wake time drift ≤ 60 min on weekends.
+22. Caffeine cutoff 2 PM.
+23. Screens off at 9:30 PM. Phone out of room at 10 PM.
+24. **Cognitive lock at 8:30 PM. No code, product, architecture, hard thinking after this.**
+25. Sleep bank before known crunches: 8.5–9 hrs/night for 3 nights prior.
+
+### Life
+26. Human hour (8:30–9:30 PM) is protected. Not scheduled for work.
+27. Founder Mode is decided by Sunday. Not renegotiated Wednesday.
+28. Weekly stress score (1–10). If 8+ two weeks running → mandatory Recovery Week.
+29. Don't compile new tracking. If it's not in §7C, don't add it.
+30. Ego is the enemy. Choosing Founder Mode during a crunch is maturity, not failure.
+
+### Implementation Intentions (If → Then)
+Pre-decide these once. Never think about them again.
+
+- **IF** I miss breakfast, **THEN** the first available break becomes breakfast.
+- **IF** I miss Monday's workout, **THEN** it moves to Tuesday, and the week continues normally (no cramming).
+- **IF** dinner exceeds calorie target, **THEN** I resume the template at breakfast tomorrow.
+- **IF** I'm in flow past 8:30 PM, **THEN** I write a 3-line "resume here tomorrow" note and close the laptop.
+- **IF** I wake and see 2+ red flags, **THEN** today's training is auto-reduced.
+- **IF** a family event lands on a training day, **THEN** the workout moves or drops; family wins.
+- **IF** I feel guilty about a missed session, **THEN** I execute the next session — guilt is not a metric.
+
+---
+
+## 7. CHECKLISTS
+
+### 7A. Morning Checklist (2 min)
+- [ ] Water 500ml
+- [ ] Sunlight window / 5-min outdoor walk
+- [ ] 3-min mobility
+- [ ] Readiness log (see 7C)
+- [ ] Supplements (D3, omega-3, psyllium)
+- [ ] Phone stays off until deep-work block ends
+
+### 7B. Pre-Gym Checklist (Mon/Wed/Fri, 5 PM)
+- [ ] Water bottle full
+- [ ] Snack eaten (30g P) 60–90 min prior
+- [ ] Gym clothes on before leaving desk
+- [ ] Training log ready (last week's numbers pulled)
+- [ ] Phone on Do Not Disturb
+
+### 7C. Daily Log (30 sec, one Notes entry)
+```
+Date | Sleep (hrs) | Protein Y/N | Trained Y/N | Energy /10
+Weekly: + Stress /10, Resting HR
+Training days: + 4 compound numbers (Sq/DL/Bn/Row: weight × reps × RIR)
+```
+That's it. Four data points. Nothing else.
+
+### 7D. Sunday Meal Prep (60 min)
+- [ ] Boil 12 eggs
+- [ ] Cook 800g chicken (grilled or curry base) → 4 portions
+- [ ] Cook rice (3-day batch)
+- [ ] Soak dal for Monday
+- [ ] Wash/chop vegetables (2–3 days)
+- [ ] Cut fruit for the week
+- [ ] Prep 5x whey scoops in small containers
+- [ ] Water bottle for Monday
+
+### 7E. Wednesday Mini-Prep (30 min)
+- [ ] Cook 600g chicken OR fish
+- [ ] Refresh rice batch
+- [ ] Boil 6 eggs
+
+### 7F. Sunday Environmental Check
+- [ ] Gym bag packed for Monday
+- [ ] Prepped meals visible in fridge front
+- [ ] High-risk snacks out of immediate reach
+- [ ] Laptop moved off nightstand
+- [ ] Phone charger relocated (out of bedroom)
+- [ ] Paper book on nightstand
+
+### 7G. Pre-Bed Checklist (10:00–10:30 PM)
+- [ ] Journal + tomorrow's top 3 written
+- [ ] Tier 2 mobility done (5 min)
+- [ ] Phone in another room
+- [ ] Water bottle by bed for morning
+- [ ] Room temperature 20–22°C
+- [ ] Reading (paper, dim light) until sleepy
+
+### 7H. Weekly Review Checklist (Sunday 15 min)
+- [ ] Bodyweight 7-day avg logged
+- [ ] Waist logged
+- [ ] 4 compound numbers vs last week
+- [ ] Adherence % calculated
+- [ ] Resting HR weekly avg
+- [ ] Stress /10
+- [ ] "What broke?" + "One change?" + "Stop doing?" answered
+- [ ] Next week categorized (Standard / Founder / Emergency)
+- [ ] Meal prep list drafted
+
+---
+
+## 8. EMERGENCY PROTOCOLS
+
+### 8A. Missed Workout
+1. If you missed by 1 day and tomorrow is clear → move it, continue as normal.
+2. If shuffling would create 3 lifting days in a row → **skip it**, resume next scheduled session.
+3. Never train 2 days in a row that weren't planned that way.
+4. Do not "make up" volume by extending the next session.
+5. Log why. If the same pattern repeats 2 weeks → structural fix at Sunday review.
+
+### 8B. Missed Multiple Meals / Blown Nutrition Day
+1. Resume template at the next meal.
+2. Do NOT restrict tomorrow to compensate.
+3. Do NOT add cardio to punish.
+4. If it happened because of a chaotic day → the day was the problem, not the food.
+5. If it happens 3+ times in a week → the meal prep failed. Fix Sunday's prep, not the food.
+
+### 8C. Illness — Full Protocol
+
+**Symptoms above the neck (mild cold, scratchy throat):**
+- Train at 60% intensity. Skip cardio.
+- Sleep +30 min.
+- Zinc lozenge, hydrate, extra vitamin C.
+
+**Symptoms below the neck (fever, body aches, GI, cough):**
+1. **Stop training immediately.** Non-negotiable.
+2. Enter Maintenance Mode: TDEE + 200 kcal, protein locked at 140g, extra fluids.
+3. Sleep 8–9 hrs. Naps allowed.
+4. No cognitive lock override — even sicker brains don't code well.
+5. **Return criteria:** 48 hours symptom-free AND resting HR back to baseline.
+6. **Return sequence:**
+   - Session 1: 50% volume, feels-stupidly-easy.
+   - Session 2: 75%.
+   - Session 3: normal.
+7. Do NOT compress the return. Do NOT try to "make up" fat loss. 1 week is not a setback.
+8. If illness > 5 days OR hospitalization → resume from the phase you were in, not the week number.
+
+### 8D. Travel — Full Protocol
+
+**Pack list (universal):**
+- Earplugs + eye mask
+- Whey packets (5)
+- Almond/protein bar (3)
+- Resistance band
+- Water bottle
+- Magnesium (if using)
+
+**Day-of arrival:**
+- Get sunlight within 1 hr of arrival.
+- Walk 30 min after checking in.
+- First meal: protein + veg.
+
+**Training while traveling:**
+- Hotel gym: 1 full-body/day (bench or push-up variant, row or pulldown, squat or leg press, 3x each).
+- No gym: bodyweight circuit — 15 push-ups, 20 squats, 30-sec plank, 10 rows on band. 4 rounds.
+- Missed all training days: it's fine. Habit resumes on return.
+
+**Return day:**
+- Resume standard plan immediately.
+- Do NOT add extra volume or cut calories to "reset."
+- Sleep protocol back on lock the first night home.
+
+### 8E. Plateau — Weight or Waist Not Moving
+
+**3 weeks flat weight + waist, adherence strong:**
+1. Verify adherence is actually strong (log doesn't lie).
+2. Recalculate TDEE (weight has dropped → maintenance is lower).
+3. Choose ONE (not both):
+   - Drop 150 kcal from current phase target, OR
+   - Add 1,000 steps/day.
+4. Reassess in 2 weeks.
+5. If still flat → 5-day diet break at maintenance, then resume with revised deficit.
+
+**Strength dropping while weight loss on target:**
+- Deficit too aggressive. Add 200 kcal. Reassess in 2 weeks.
+
+**Adherence < 60% for 2 weeks:**
+- System too demanding. Drop to Tier 0 only (sleep + protein + 20-min walk) for 1 week. Reset.
+
+### 8F. Startup / Exam Crisis (Predictive)
+
+**Trigger:** you know a crunch is coming (product launch, exams, investor meeting, MUNSHI demo, family event).
+
+**Preemptive protocol (starts 3 days before):**
+1. Sleep bank: 8.5 hrs/night × 3 nights.
+2. Meal prep DOUBLED — cook 6 portions Sunday instead of 4.
+3. Switch to Founder Mode training BEFORE the crunch starts.
+4. Cancel low-value social obligations.
+5. Human hour becomes 8:30–9:00 PM only (30 min). Still protected.
+
+**During:**
+- Maintenance calories (not deficit).
+- 1 full-body session for the week if 2 feels impossible.
+- Sleep + protein locked. Everything else negotiable.
+- Cognitive lock enforced — even more strictly, not less.
+
+**After:**
+- Automatic Recovery Week. Standard split, 70% volume. No progression attempts.
+- 1 extra sleep hour/night for 3 nights.
+- Do NOT compensate with extra deficit.
+
+### 8G. Two Consecutive Crunch Weeks
+
+Auto-trigger: **Mandatory Recovery Week.**
+- Standard 3-day split at 70% volume, no progression.
+- Nutrition at maintenance for 5 days.
+- Sunday reserve day = full rest (no deep work, no chores beyond meal prep).
+- Weekly stress score must drop to ≤ 6 before resuming standard progression.
+
+### 8H. Emotional / Crisis Eating
+
+**Trigger:** exam stress, startup setback, family conflict, general low mood pushing you toward the pantry.
+
+Protocol:
+1. Recognize it (this is the whole game — labeling the state).
+2. Drink 500ml water. Wait 10 min.
+3. If still driven to eat → eat protein + fiber first (curd + fruit, boiled eggs, dal).
+4. If it's genuinely a craving that won't quit → eat the thing. Once. Full portion. At the table, not standing.
+5. Log it as data, not shame.
+6. Do NOT restrict tomorrow.
+7. If this pattern repeats 2+ times in a week → the stressor is the problem. Address it (talk to someone, deload the week, sleep more), not the food.
+
+### 8I. Injury (Joint, Not Muscle Soreness)
+
+- Muscle soreness = normal. Train through, foam roll, hydrate.
+- Joint pain, sharp pain, or persistent pain = **stop that exercise immediately.**
+- Sub in a pain-free alternative for that session.
+- If pain persists 1 week → skip that movement pattern for 2 weeks.
+- If pain persists 2 weeks OR any swelling / instability / numbness → **doctor/physio.** Non-negotiable.
+
+### 8J. Total System Failure (You Fell Off for a Week+)
+
+1. Do not audit the past. It happened. Move on.
+2. This Sunday: skip weekly review. Do only meal prep.
+3. Monday: execute one thing. Just breakfast + gym. Nothing else.
+4. Tuesday: execute two things.
+5. By Friday: full plan back online.
+6. Do NOT try to compress "missed" progress into the remaining weeks.
+7. Ratio-adjust the 16-week endpoint if needed — 78–80 kg becomes 80–82 kg. That's fine. You executed under real conditions.
+
+---
+
+## APPENDIX A — Phase Summary at a Glance
+
+| Phase | Weeks | Calories | Volume (sets/muscle) | Notes |
+|---|---|---|---|---|
+| Ramp-in | 1–2 | 2,400 | 6–8 | Learn template at maintenance |
+| Cut A | 3–6 | 2,250 | 9–11 | Modest deficit |
+| Diet break | 7–8 | 2,500 | 10–12 (or deload) | Leptin/mental reset |
+| Cut B | 9–12 | 2,200 | 10–12 | Deepest cut |
+| Deload | 13 | 2,500 | 60% loads | Mandatory |
+| Cut C | 14–16 | 2,250 | 10–12 | Consolidation |
+
+---
+
+## APPENDIX B — Escalation Cheat Sheet
+
+**See doctor immediately:** chest pain, unusual shortness of breath, fainting, blood in stool/urine, persistent thirst + urination, fatigue > 2 weeks despite sleep, joint injury with swelling/numbness.
+
+**Schedule within 2 weeks:** HbA1c ≥ 5.7, fasting insulin > 10, ApoB > 90, LDL > 130, trig > 150, ALT > 40, Vit D < 20, B12 < 300, BP consistently > 130/85, sleep < 6.5 hrs despite 4 weeks of hygiene, persistent mood changes > 2 weeks.
+
+**Program restructure:** zero fat loss 3 weeks with strong adherence, strength dropping consistently, adherence < 60% for 2 weeks, sleep < 6 hrs despite hygiene.
+
+**Abort to Maintenance Mode:** startup crisis > 2 weeks, family/relationship crisis, injury > 2 weeks, illness > 5 days, hospitalization.
+
+---
+
+*Version 2.1 — audit-integrated. Print §1, §5, §7. Bookmark §8. Everything else is reference.*

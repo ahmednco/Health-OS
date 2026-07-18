@@ -1,0 +1,519 @@
+# 16-Week Gym Program
+
+**Extension of the transformation system. Same design philosophy: minimum viable, autoregulated, pre-decided.**
+
+---
+
+## Assumptions (verify or correct)
+
+- **Experience:** Novice. Has lifted casually or not at all. Comfortable with basic movements but form is unrefined.
+- **Injuries:** None diagnosed. Postural load is real (sitting 60–75 hrs/week) but not pathological.
+- **Access:** Commercial gym — barbell + rack + bench, machines (leg press, hack squat, lat pulldown, seated row, hamstring curl, leg extension, tricep pushdown, chest press), dumbbells to 40 kg+, cables.
+- **Time available:** 60–75 min/session, 4 sessions/week baseline, drops to 2–3 during crunch weeks.
+
+Any deviation from these — particularly injuries — invalidates specific exercise selections. Substitute list at the end covers most cases.
+
+---
+
+## 1. Periodization
+
+16 weeks = one macrocycle = four 4-week mesocycles. Each mesocycle has a distinct primary adaptation and load profile.
+
+| Phase | Weeks | Adaptation focus | Volume | Intensity (RIR) | Load range | Primary risk |
+|---|---|---|---|---|---|---|
+| **1. Skill Acquisition** | 1–4 | Motor learning, connective tissue prep, work capacity | 6–8 sets/muscle/wk | 3–4 | 50–65% e1RM | Ego lifting |
+| **2. Volume Accumulation** | 5–8 | Hypertrophy base, MEV → MAV | 10–12 sets/muscle/wk | 2–3 | 65–75% e1RM | Under-recovery |
+| **3. Hypertrophic Intensification** | 9–12 | Peak stimulus, strength expression | 12–16 sets/muscle/wk | 1–2 (last set) | 70–82% e1RM | CNS burnout |
+| **4. Deload + Consolidation** | 13–16 | Recovery, retest, plan next block | 6 → 10 sets/muscle/wk | 4 (wk 13), 2–3 (wk 14–15) | 60% → rebuild | Skipping the deload |
+
+**Load-bearing sequencing rule:** never skip forward. If Phase 1 feels "too easy," you're doing it right — you're teaching your CNS the movement pattern under conditions where fatigue doesn't corrupt the signal. Beginner programs fail at Phase 3 because their Phase 1 was actually Phase 2.
+
+**Mesocycle within each phase (weekly structure):**
+
+- Week 1: baseline load
+- Week 2: +1 rep or +small load
+- Week 3: +1 rep or +small load (peak of mesocycle)
+- Week 4 of Phase 1/2/3: lower-stress week (drop last set of each exercise, hold weights) — NOT a full deload, just a nudge to let fatigue clear before the next phase's step-up
+
+Phase 4 Week 13 is the only *full* prescribed deload.
+
+---
+
+## 2. Weekly Split
+
+### Standard week (4 sessions) — the default
+
+| Day | Session | Total time |
+|---|---|---|
+| Mon | **Upper A** — horizontal push/pull, vertical push | 60–75 min |
+| Tue | **Lower A** — squat-dominant | 60–75 min |
+| Wed | Rest + 30 min walk | — |
+| Thu | **Upper B** — vertical pull, incline push, arms | 60–75 min |
+| Fri | **Lower B** — hinge-dominant | 60–75 min |
+| Sat | Zone 2 cardio 25 min (or rest) | 25 min |
+| Sun | Rest + weekly review + mobility session | 20 min mobility |
+
+### Reduced week (3 sessions) — crunch weeks
+
+When the escalation rules kick in (ATEDD + college + internship stack), swap to:
+
+| Day | Session | Focus |
+|---|---|---|
+| Mon | **Full Body A** | Squat + horizontal push + horizontal pull |
+| Wed | **Full Body B** | Deadlift + vertical push + vertical pull |
+| Fri | **Full Body C** | Leg press + incline press + row + arms |
+
+Each session: 4 exercises × 3 sets, ~45 min. Compounds only, isolations dropped. This preserves the "3 sessions/week minimum" load-bearing principle from the master system.
+
+### Minimum viable week (2 sessions) — abort mode
+
+Two full-body sessions, 3 days apart, 40 min each: squat OR deadlift, bench OR OHP, row, leg press. That's it. Maintenance.
+
+---
+
+## 3. Exercises
+
+### UPPER A — Mon
+
+| Slot | Exercise | Phase 1 sub (learning) | Substitution if unavailable |
+|---|---|---|---|
+| Primary compound | **Barbell Bench Press** | Machine Chest Press | Dumbbell Bench Press |
+| Secondary compound | **Barbell Row** (Pendlay or bent-over) | Chest-supported Row (machine) | Seated Cable Row |
+| Vertical press | **Seated Dumbbell Shoulder Press** | Machine Shoulder Press | Standing Landmine Press |
+| Vertical pull | **Lat Pulldown** (wide, pronated) | (same — already machine) | Assisted Pull-up |
+| Arms | **Barbell Curl** | Dumbbell Curl | Cable Curl |
+| Optional finisher | Face Pull 3×15 | (same) | Band Pull-Apart |
+
+### LOWER A — Tue (squat-dominant)
+
+| Slot | Exercise | Phase 1 sub | Substitution |
+|---|---|---|---|
+| Primary compound | **Back Squat** | Goblet Squat + Leg Press | Hack Squat Machine |
+| Hinge | **Romanian Deadlift** (dumbbell first, barbell wk 3+) | Dumbbell RDL | 45° Hip Extension |
+| Leg press | **Leg Press** | (same) | Bulgarian Split Squat |
+| Hamstring iso | **Seated Hamstring Curl** | (same) | Lying Hamstring Curl |
+| Calf | **Standing Calf Raise** | Seated Calf Raise | Leg Press Calf |
+| Core (see §10) | Pallof Press + Dead Bug | (same) | — |
+
+### UPPER B — Thu
+
+| Slot | Exercise | Phase 1 sub | Substitution |
+|---|---|---|---|
+| Primary compound | **Incline Dumbbell Press** (30°) | Incline Machine Press | Incline Barbell Press |
+| Vertical pull | **Pull-up** (assisted band or machine) | Lat Pulldown (neutral grip) | Assisted Pull-up Machine |
+| Secondary pull | **Single-Arm Dumbbell Row** | Chest-supported DB Row | Seal Row |
+| Delts (side) | **Dumbbell Lateral Raise** | Cable Lateral Raise | Machine Lateral Raise |
+| Triceps | **Cable Tricep Pushdown** (rope) | (same) | Overhead Cable Extension |
+| Biceps | **Incline Dumbbell Curl** | Standing DB Curl | Preacher Curl |
+
+### LOWER B — Fri (hinge-dominant)
+
+| Slot | Exercise | Phase 1 sub | Substitution |
+|---|---|---|---|
+| Primary compound | **Trap-Bar Deadlift** (or Conventional wk 5+) | Trap-Bar Deadlift, empty bar Wk 1 | Rack Pull (mid-shin) |
+| Secondary squat | **Hack Squat** (machine) | (same) | Front Squat OR Bulgarian Split Squat |
+| Unilateral | **Walking Dumbbell Lunge** | Stationary DB Lunge | Reverse Lunge |
+| Quad iso | **Leg Extension** | (same) | Sissy Squat |
+| Core (see §10) | Side Plank + Bird Dog | (same) | — |
+| Calf (optional) | Seated Calf Raise | (same) | — |
+
+**Note on deadlift choice:** Trap-bar > conventional for Phase 1–2 because the load line runs through the center of mass, reducing shear on the lower back and demanding less hip-hinge precision. Transition to conventional deadlift in Phase 2 Week 6 IF trap-bar form is clean AND you can hip-hinge without lumbar rounding (film a set from the side to check). If either fails, stay on trap-bar through Phase 3 — this is not a downgrade.
+
+**Note on front squat:** Only introduce if wrist/thoracic mobility allows a full front-rack. If not, hack squat is the equal or better hypertrophy tool. No ego points for front squats.
+
+---
+
+## 4. Warmup
+
+Same protocol every session. Total: ~10 min. Don't skip. This is the injury-prevention lever with the highest ROI.
+
+**Block 1 — General (5 min):**
+- Stationary bike or incline treadmill (5% grade, 5 km/h) at conversational pace until you break a light sweat. Not hard — you're raising core temp, not doing cardio.
+
+**Block 2 — Dynamic mobility (3 min) — session-specific:**
+
+*Before Upper A/B:*
+- Cat-cow × 10
+- Thoracic rotations (open book) × 8/side
+- Shoulder CARs × 5 each direction
+- Band pull-apart × 15
+- Scapular push-up × 10
+
+*Before Lower A/B:*
+- Cat-cow × 10
+- 90/90 hip switches × 10
+- Ankle rocks (dorsiflexion) × 10/side
+- Bodyweight squat × 10 (slow, controlled)
+- Glute bridge × 10
+
+**Block 3 — Ramp-up sets for primary compound (~2 min):**
+
+Never jump straight to working weight. Ramp:
+
+| Set | Load | Reps | Purpose |
+|---|---|---|---|
+| 1 | Empty bar | 8 | Groove pattern |
+| 2 | ~40% working | 5 | Warm tissue |
+| 3 | ~65% working | 3 | Prime nervous system |
+| 4 | ~85% working | 1 | Feel the top set |
+| → | Working set 1 | Prescribed reps | Start counting |
+
+For machines/isolations: 1 easy ramp set of 8–10 reps at ~60% working load. That's enough.
+
+---
+
+## 5. Sets and Reps
+
+Master reference. All working sets after the ramp-up.
+
+### Phase 1 (Weeks 1–4) — Skill Acquisition
+
+| Slot | Sets × Reps | RIR | Rest | Tempo |
+|---|---|---|---|---|
+| Primary compound | 3 × 6–8 | 3–4 | 2.5–3 min | 3-0-1-0 (3s down) |
+| Secondary compound | 3 × 8–10 | 3 | 2 min | 2-0-1-0 |
+| Vertical press/pull | 3 × 8–10 | 3 | 2 min | 2-0-1-0 |
+| Isolations | 3 × 12–15 | 2–3 | 60–90 sec | 2-0-1-0 |
+
+**Weekly per-muscle set count:** Chest 6, Back 8, Shoulders 6, Quads 6, Hams 6, Arms 6, Calves 6.
+
+### Phase 2 (Weeks 5–8) — Volume Accumulation
+
+| Slot | Sets × Reps | RIR | Rest | Tempo |
+|---|---|---|---|---|
+| Primary compound | 4 × 5–8 | 2–3 | 3 min | 2-0-1-0 |
+| Secondary compound | 3 × 8–10 | 2 | 2 min | 2-0-1-0 |
+| Vertical press/pull | 3 × 8–12 | 2 | 2 min | 2-0-1-0 |
+| Isolations | 3–4 × 10–15 | 2 | 60–90 sec | 2-0-1-0 |
+
+**Weekly per-muscle set count:** Chest 10, Back 12, Shoulders 10, Quads 10, Hams 10, Arms 10, Calves 8.
+
+### Phase 3 (Weeks 9–12) — Hypertrophic Intensification
+
+| Slot | Sets × Reps | RIR | Rest | Tempo |
+|---|---|---|---|---|
+| Primary compound | 4 × 4–6 | 1–2 | 3–4 min | 2-1-1-0 (pause) |
+| Secondary compound | 4 × 6–10 | 2 | 2.5 min | 2-0-1-0 |
+| Vertical press/pull | 3–4 × 8–12 | 1–2 | 2 min | 2-0-1-0 |
+| Isolations | 4 × 10–15 | 1 (last set) | 60–90 sec | 2-0-1-0, last set slow eccentric |
+
+**Weekly per-muscle set count:** Chest 14, Back 16, Shoulders 12, Quads 14, Hams 12, Arms 12, Calves 10.
+
+### Phase 4 (Weeks 13–16)
+
+- **Wk 13:** Everything at 60% of Phase 3 working weight, same reps/sets, tempo 3-1-1-0 (deliberate). Feels stupidly easy. That's the point.
+- **Wk 14:** Return to Phase 2 volume, Phase 2 loads.
+- **Wk 15:** Test new top sets on the 4 compounds (see §6).
+- **Wk 16:** Assessment week (photos, measurements, blood work). Continue Phase 2 volume, no new PRs — you're gathering data.
+
+---
+
+## 6. Progressive Overload Plan
+
+**Method: Double progression.** Increase reps first within the range, then load.
+
+**Rule:**
+1. If you complete all prescribed sets at the **top of the rep range** with **RIR ≥ target** for **2 consecutive sessions** → add load next session.
+2. If you can't hit the bottom of the rep range for a set → hold the load, keep pushing reps.
+3. If you go backward (fewer reps than last session) for 2 sessions → deload that specific lift by 10% and rebuild.
+
+**Load increments:**
+
+| Lift type | Increment | Notes |
+|---|---|---|
+| Barbell lower body (squat, deadlift, hack squat) | +2.5 kg | Use 1.25 kg plates each side |
+| Barbell upper body (bench, OHP, row) | +1.25 kg | Buy fractional plates (0.5 kg × 4). Non-negotiable — micro-loading is why beginners plateau. |
+| Dumbbell lifts | Next size up (usually +2 kg total) | Once you hit top reps at current size, jump |
+| Machine lifts | +1 pin | Or 2.5–5 kg depending on machine |
+| Isolations | +1 rep first, then +load | Rep progression is the primary driver |
+
+**Deliberate under-loading rule:** in Phase 1, if you're between two loads, **pick the lighter one**. You're not testing strength — you're building a base. This applies especially to Weeks 1–2. Expect to feel like you're leaving reps in the tank. You are. That's correct.
+
+**Tracking the 4 compounds** (from the master tracking system):
+
+| Lift | Log entry format | Example |
+|---|---|---|
+| Squat | Top set weight × reps × RIR | 60 kg × 8 × RIR 3 |
+| Bench | Top set weight × reps × RIR | 50 kg × 7 × RIR 3 |
+| Row | Top set weight × reps × RIR | 55 kg × 8 × RIR 3 |
+| Deadlift (trap-bar) | Top set weight × reps × RIR | 80 kg × 6 × RIR 3 |
+
+That's 4 numbers per week. Not 40. If any of the 4 hasn't moved in 3 weeks → diagnostic time (recovery, sleep, nutrition, or programming — usually not programming).
+
+**Estimated end-of-16-week loads** (approximate, for planning; your actuals are whatever they are):
+
+| Lift | Wk 1 target | Wk 15 target | Δ |
+|---|---|---|---|
+| Back Squat | 40–50 kg × 8 | 80–100 kg × 5 | ~2x |
+| Bench Press | 30–40 kg × 8 | 55–70 kg × 5 | ~1.7x |
+| Barbell Row | 40 kg × 8 | 65–80 kg × 5 | ~1.7x |
+| Trap-Bar Deadlift | 60–70 kg × 6 | 110–140 kg × 4 | ~1.9x |
+
+Beginner gains window is real. Don't chase these — respect the RIR ranges, and they'll happen.
+
+---
+
+## 7. Deload Week (Wk 13)
+
+**Structure — same split, reduced everything:**
+
+| Variable | Deload value |
+|---|---|
+| Load | 60% of Phase 3 working weight |
+| Sets | Same as Phase 3 |
+| Reps | Same as Phase 3 (feel very easy) |
+| RIR | 4–5 |
+| Tempo | 3-1-1-0 (slow controlled) |
+| Rest | Same |
+| Cardio | 1 Zone 2 session instead of 2 |
+| Sleep target | 8.5 hrs (up from 7.5) |
+
+**Do NOT:**
+- Skip sessions ("I'll just rest instead") — you'll lose motor patterns and readiness
+- Add exercises ("since it's easy, I'll do more")
+- Test 1RMs
+- Add cardio
+
+**Do:**
+- Sleep more
+- Eat maintenance calories (add back the 450 kcal deficit for this week — helps recovery)
+- Get extra mobility work in
+- Feel underwhelmed — the deload is working
+
+**Unscheduled deload triggers (insert immediately, don't wait for Wk 13):**
+- 3 consecutive workouts where top sets drop
+- RPE feels ≥2 points higher than usual on same load
+- Resting HR ≥10 bpm above baseline for 2 mornings
+- Sleep < 6 hrs for 3 consecutive nights
+- Energy score < 4/10 for 3 days
+- Persistent joint (not muscle) discomfort
+
+When triggered, run the same 60% protocol for 5–7 days, then rebuild over the following week.
+
+---
+
+## 8. Failure Strategy
+
+**The rule:** you do not train the compound lifts to failure. Ever. In this program.
+
+Why: (a) failure on compounds = form breakdown = injury; (b) failure on compounds requires 48–72 hrs to recover CNS-wise, which trashes the next lower/upper session; (c) research (Helms, Israetel) shows RIR 1–3 produces near-equal hypertrophy to RIR 0 with far lower cost.
+
+### RIR by phase (repeat, because this is load-bearing)
+
+| Phase | Compound RIR | Isolation RIR |
+|---|---|---|
+| 1 | 3–4 | 2–3 |
+| 2 | 2–3 | 2 |
+| 3 | 1–2 | 1 (last set only) |
+| 4 (wk 13) | 4–5 | 4 |
+
+### How to know what RIR you're actually at
+
+Beginners overestimate RIR (they think they have 1 rep left; they have 4). Calibration drill in Week 2:
+
+Pick an isolation exercise (leg extension, lat pulldown). Do a set to true failure. Note the reps. Next session, do the same weight to RIR 3 (stop when you *think* you have 3 left). If the failure-set reps were 12, your RIR 3 set should be 9. If you did 11, you were actually at RIR 1. Adjust.
+
+Do this once for upper-body isolation, once for lower-body isolation. Now you have calibrated intuition.
+
+### If you accidentally hit failure on a compound
+
+1. Rack the weight. No forced reps. No drop sets.
+2. Log it: "Failed at rep X on set Y."
+3. Reduce the next set by 5% AND check: were you under-slept, under-fed, or under-warmed?
+4. Do NOT try to make up the missed volume in the same session.
+
+### If you fail two sets in a row on the same lift
+
+1. End the exercise for the day. Move to the next.
+2. Next session on that lift: drop 10%, rebuild.
+3. If it happens again the next session → unscheduled deload.
+
+### Safety hardware — non-negotiable
+
+- **Barbell squat, bench:** ALWAYS set safety pins in the rack at a height that catches the bar if you fail. If your gym has no rack with pins, use Smith machine or DB variations. If solo and no pins, don't attempt barbell bench — use dumbbells.
+- **Deadlift:** Failure = drop the bar. Don't try to "save" it. Bumper plates preferred.
+
+### The one exception — isolation exercises, last set only, Phase 3
+
+On the *very last set* of an isolation (e.g., last set of leg extension, cable curl, tricep pushdown) in Phase 3, you may push to RIR 0. Nowhere else. Not compounds, not earlier sets.
+
+---
+
+## 9. Cardio
+
+### Zone 2 protocol (baseline: 2 sessions/week)
+
+| Variable | Value |
+|---|---|
+| Duration | 20–30 min per session |
+| Frequency | 2×/week |
+| Days | Wed + Sat (non-lifting) |
+| Mode | Stationary bike (preferred), incline treadmill walk (10–12% grade, 5.5 km/h), elliptical, or rowing at moderate intensity |
+| Intensity | HR 60–70% max = ~140–155 bpm for a 19-year-old. **Talk test:** you can hold a conversation but not sing. |
+| Fasted? | Doesn't matter. Do it whenever it fits. |
+
+**No high-impact running until Month 5+.** Your connective tissue is untrained; running with 86 kg loads knee cartilage in a way that produces overuse injuries in 6–8 weeks. Incline walking gives you 90% of the cardiovascular benefit with 10% of the injury risk.
+
+### Post-meal walks (bonus, unstructured)
+
+10–15 min walks after lunch and dinner. Doesn't count as a cardio "session" — it's a glucose-management tool. Stackable. Free. Cumulative 20–30 min/day of low-intensity movement drives up NEAT (non-exercise activity thermogenesis), which is a large lever for fat loss.
+
+**Target:** 8,000 steps/day baseline, 10,000+ on rest days.
+
+### Phase progression for cardio
+
+| Phase | Cardio sessions/week | Duration |
+|---|---|---|
+| 1 | 2 | 20 min |
+| 2 | 2 | 25 min |
+| 3 | 2 | 25–30 min |
+| 4 (deload) | 1 | 20 min |
+
+Do NOT scale cardio faster than this — it eats into recovery for lifting, which is where the body composition change actually comes from.
+
+### Intervals / HIIT
+
+Reintroduce Wk 17+ only, and only 1×/week to start. In the current 16 weeks, all cardio is steady-state Zone 2. This is a deliberate choice — intervals compete with lower-body training for recovery, and you can't afford that competition while you're building a base.
+
+---
+
+## 10. Core
+
+**Never a standalone day.** 4–6 min appended to the end of Lower A and Lower B sessions. Total: 8–12 min of core work per week.
+
+**Principle: anti-movement, not flexion.** Given your postural load (thoracic kyphosis, hip flexor tightness from sitting), spinal flexion exercises (crunches, sit-ups, Russian twists) reinforce the exact patterns you don't want. Anti-extension, anti-rotation, and anti-lateral flexion build the bracing capacity that protects your squat and deadlift.
+
+### Lower A finisher (Tue)
+
+| Exercise | Sets × Reps | Rest | Notes |
+|---|---|---|---|
+| Pallof Press (cable, anti-rotation) | 3 × 10/side | 45 sec | Slow, deliberate, don't let torso rotate |
+| Dead Bug (anti-extension) | 3 × 8/side | 45 sec | Lower back stays glued to floor |
+| Farmer Carry (bracing) | 2 × 20m | 60 sec | Heavy dumbbells, walk tall |
+
+### Lower B finisher (Fri)
+
+| Exercise | Sets × Reps | Rest | Notes |
+|---|---|---|---|
+| Side Plank (anti-lateral flexion) | 3 × 20–30 sec/side | 45 sec | Ribs down, glutes squeezed |
+| Bird Dog (contralateral stability) | 3 × 8/side | 45 sec | Pause 2 sec at top |
+| Hanging Knee Raise (anti-extension, moving) | 3 × 8–12 | 60 sec | No swinging. If you can't control it, do Lying Leg Raise. |
+
+### Progression
+
+- Phase 1–2: as prescribed above
+- Phase 3: add resistance (banded Pallof, weighted dead bug), extend side plank to 45 sec
+- Phase 4: hold Phase 2 protocol
+
+### What NOT to do
+
+- Crunches / sit-ups / any spinal flexion under load
+- Russian twists with a weight (spinal rotation under load — hard pass)
+- Ab wheel (fine long-term, but requires more bracing capacity than Phase 1–2 has)
+
+Your compound lifts (squat, deadlift, OHP, row) are already high-quality core training via bracing under load. The core work above is targeted supplementary, not the main event.
+
+---
+
+## 11. Mobility
+
+Three tiers, three time budgets, three purposes. Do all three.
+
+### Tier 1 — Pre-session (3 min, every session)
+
+Already covered in §4 warmup Block 2. This is your mobility floor — it counts toward the weekly total.
+
+### Tier 2 — Pre-bed (5 min, daily)
+
+Directly from the master system. Non-negotiable. This is the single highest-ROI postural intervention.
+
+| Exercise | Duration | Fixes |
+|---|---|---|
+| Couch stretch (each side) | 60 sec/side | Hip flexor length — the #1 driver of anterior pelvic tilt |
+| Doorway pec stretch | 60 sec | Rounded shoulders from laptop posture |
+| Cat-cow | 60 sec | Thoracic mobility |
+| 4-7-8 breathing | 2 min | Parasympathetic wind-down (sleep prep) |
+
+### Tier 3 — Sunday deep session (20 min, weekly)
+
+Longer, deliberate. Do this during your Sunday review or before it.
+
+**Block A — Hips (7 min):**
+- 90/90 stretch: 90 sec/side
+- Pigeon pose: 90 sec/side
+- Cossack squat rocks: 10/side
+- Deep squat hold: 60 sec
+
+**Block B — Thoracic (7 min):**
+- Foam roller thoracic extensions: 10 reps × 2 sets
+- Wall slides: 10 × 2 sets
+- Prone Y-T-W (light dumbbells or bodyweight): 10 each × 2 sets
+- Open book stretch: 8/side
+
+**Block C — Shoulders + ankles (6 min):**
+- Band shoulder dislocates: 10 × 2 sets (start wide grip, narrow over weeks)
+- Wall ankle dorsiflexion: 10/side × 2 sets
+- Doorway hangs (passive): 30 sec × 3
+
+### What each tier fixes
+
+| Problem from sitting 60–75 hrs/week | Tier 1 | Tier 2 | Tier 3 |
+|---|---|---|---|
+| Tight hip flexors → APT → back pain | Cat-cow, hip switches | Couch stretch ★ | 90/90, pigeon ★ |
+| Rounded shoulders → pressing pain | Band pull-apart | Pec stretch ★ | Wall slides, Y-T-W ★ |
+| Thoracic kyphosis → OHP limitations | Thoracic rotations | Cat-cow | Foam roller ext ★ |
+| Ankle stiffness → squat depth loss | Ankle rocks | — | Wall dorsiflexion ★ |
+| Locked scapulae → pull-up struggles | Scapular push-ups | — | Passive hangs ★ |
+
+★ = the highest-leverage exercise for that problem.
+
+### Rules
+
+- Mobility is not a warmup replacement, not a workout replacement, and not a substitute for actually moving under load. Squats build hip mobility more than stretching does.
+- If a joint hurts during mobility, stop. Mobility ≠ pain tolerance.
+- Track: on Sunday, quickly note "hip range: better / same / worse than last week" for hips, thoracic, shoulders. That's the whole tracking.
+
+---
+
+## Substitution rules (quick reference)
+
+If your gym is missing equipment or something aggravates a joint, sub within the same movement pattern:
+
+| Pattern | Barbell | Dumbbell | Machine | Bodyweight/other |
+|---|---|---|---|---|
+| Horizontal push | Bench Press | DB Bench Press | Chest Press Machine | Push-up (weighted) |
+| Horizontal pull | Barbell Row | 1-arm DB Row | Chest-supported Row | Ring Row / Inverted Row |
+| Vertical push | Overhead Press | DB Shoulder Press | Machine Shoulder Press | Pike Push-up |
+| Vertical pull | Weighted Pull-up | — | Lat Pulldown | Assisted Pull-up |
+| Squat | Back Squat | Goblet Squat | Hack Squat / Leg Press | Bulgarian Split Squat |
+| Hinge | Deadlift / RDL | DB RDL | 45° Back Extension | Kettlebell Swing |
+
+Rule: sub within the pattern, not across. Never replace a hinge with a squat "because I don't have a bar today."
+
+---
+
+## Quick-reference card (screenshot this)
+
+**Every session:**
+1. 5 min bike warmup
+2. 3 min dynamic mobility (session-specific)
+3. Ramp up primary compound (empty bar → 40% → 65% → 85% → working)
+4. Compounds first, isolations last
+5. Rest: 2.5–3 min compounds, 60–90 sec isolations
+6. Log: top set on the 4 tracked compounds
+
+**RIR by phase:**
+- Ph1: 3–4 comp / 2–3 iso
+- Ph2: 2–3 comp / 2 iso
+- Ph3: 1–2 comp / 1 iso last set
+- Ph4 deload: 4–5
+
+**Progression:** 2 sessions at top of rep range → add load (+2.5 kg lower, +1.25 kg upper).
+
+**Deload triggers:** 3-workout drop, RPE +2, HR +10 for 2 days, sleep <6 for 3 days, energy <4 for 3 days.
+
+**Abort triggers:** joint pain, <5 hr sleep (skip lifting, walk instead), <4 hr sleep (rest fully), illness.
+
+---
+
+*Cross-reference: this program assumes the Nutrition, Recovery, and Sleep systems are running as specified in the transformation architecture. If Sleep drops below 6.5 hrs consistently, this program's Phase 3 loads will break you — that's why the master doc puts Sleep upstream of Training in the dependency graph.*

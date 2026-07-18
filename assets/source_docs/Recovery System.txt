@@ -1,0 +1,84 @@
+The Recovery System should include the following modules:
+
+Sleep Protocol
+Fixed sleep/wake schedule
+Sleep optimization
+Recovery tracking
+Sleep environment
+Pre-bed nutrition
+Recovery scoring
+Morning Routine
+Wake-up sequence
+Hydration
+Sunlight exposure
+Mobility activation
+Breathing
+Morning supplements (if applicable)
+Performance readiness check
+Night Routine
+Digital sunset
+Wind-down protocol
+Stretching
+Breathing
+Journaling
+Sleep preparation timeline
+Recovery Days
+Active recovery protocol
+Mobility session
+Zone 2 cardio
+Recovery checklist
+Fatigue management
+Deload integration
+Stretching Protocol
+Dynamic warm-up stretches
+Post-workout stretches
+Daily flexibility routine
+Weekly mobility session
+Progression plan
+Foam Rolling
+Muscle-by-muscle protocol
+Duration per muscle group
+Before vs after workout usage
+Weekly schedule
+Contraindications
+Stress Management
+Cognitive recovery
+Workload management
+HRV/readiness indicators
+Parasympathetic activation
+Mental decompression
+Cold Exposure
+Timing relative to workouts
+Temperature
+Duration
+Weekly frequency
+Contraindications
+When to avoid
+Sauna Protocol
+Weekly frequency
+Session duration
+Temperature range
+Hydration protocol
+Recovery benefits
+Contraindications
+Meditation
+Daily protocol
+Duration
+Breathwork
+Focus training
+Stress reduction
+Sleep-focused meditation
+Walking
+Daily step targets
+Post-meal walks
+Recovery walks
+Zone 1 walking
+Weekly progression
+Integration with fat-loss plan
+
+The document also establishes several recovery constraints that this system should enforce:
+
+Sleep is the highest-priority recovery variable and should precede optimization of training or supplements.
+Chronic sleep debt, prolonged sitting, high cognitive workload, and stress are identified as the primary recovery bottlenecks.
+Recovery days should include Zone 2 cardio, mobility work, and walking rather than complete inactivity.
+The gym program assumes this Recovery System is functioning correctly; otherwise, higher-volume training phases are expected to fail
